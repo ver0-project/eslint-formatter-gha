@@ -57,7 +57,7 @@ corresponding GitHub annotation types:
 
 ## Requirements
 
-- Node.js >=18
+- Node.js >=18.17
 - ESLint
 
 ## License
