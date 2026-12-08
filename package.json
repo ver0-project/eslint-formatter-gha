@@ -21,7 +21,7 @@
 	"license": "MIT",
 	"author": "Anton Zinovyev <xog3@yandex.ru>",
 	"engines": {
-		"node": ">=18"
+		"node": ">=18.17"
 	},
 	"type": "module",
 	"files": [

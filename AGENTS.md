@@ -25,7 +25,7 @@ GitHub's interface.
 ## Technical Stack
 
 - **Language**: TypeScript
-- **Runtime**: Node.js ≥18
+- **Runtime**: Node.js ≥18.17
 - **Dependencies**: @actions/core for GitHub Actions integration
 - **Build**: TypeScript compiler with declaration files
 - **Package Management**: Yarn v4 with Corepack
