@@ -25,7 +25,7 @@ GitHub's interface.
 ## Technical Stack
 
 - **Language**: TypeScript
-- **Runtime**: Node.js ≥18
+- **Runtime**: Node.js ≥18.17
 - **Dependencies**: @actions/core for GitHub Actions integration
 - **Toolchain**: Vite+ (`vp`), configured in `vite.config.ts`. Its lint rules come from `@ver0/oxlint-config`
 - **Build**: `vp pack` bundles `src/index.ts` into `dist/index.js` and `dist/index.d.ts`. `eslint` is a dev dependency,

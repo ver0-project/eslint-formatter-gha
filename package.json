@@ -48,7 +48,7 @@
 		"vite": "npm:@voidzero-dev/vite-plus-core@8.4.5000"
 	},
 	"engines": {
-		"node": ">=18"
+		"node": ">=18.17"
 	},
 	"packageManager": "yarn@4.19.0"
 }
