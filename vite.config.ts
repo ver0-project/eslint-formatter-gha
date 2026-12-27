@@ -1,9 +1,13 @@
 import node from '@ver0/oxlint-config/node.js';
 import javascript from '@ver0/oxlint-config/javascript.js';
 import typescript from '@ver0/oxlint-config/typescript.js';
+import vitest from '@ver0/oxlint-config/vitest.js';
 import {defineConfig} from 'vite-plus';
 
 export default defineConfig({
+	test: {
+		dir: './src',
+	},
 	pack: {
 		entry: 'src/index.ts',
 		fixedExtension: false,
@@ -12,7 +16,7 @@ export default defineConfig({
 	},
 	lint: {
 		options: {typeCheck: true},
-		extends: [javascript, typescript, node],
+		extends: [javascript, typescript, node, vitest],
 	},
 	fmt: {
 		useTabs: true,
