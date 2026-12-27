@@ -36,7 +36,6 @@
 		"@actions/core": "^3.0.1"
 	},
 	"devDependencies": {
-		"@types/eslint": "^9.6.1",
 		"@types/node": "^26.6.12",
 		"@ver0/oxlint-config": "^2.0.4",
 		"eslint": "^10.17.0",
