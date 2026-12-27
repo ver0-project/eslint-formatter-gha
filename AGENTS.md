@@ -36,12 +36,13 @@ GitHub's interface.
 
 The commands need the global `vp`: https://viteplus.dev/guide/.
 
-| Command        | Description                        |
-| -------------- | ---------------------------------- |
-| `vp install`   | Install dependencies               |
-| `vp check`     | Format check, lint, and type check |
-| `vp fmt`       | Format                             |
-| `vp run build` | Build the package into `dist`      |
+| Command         | Description                        |
+| --------------- | ---------------------------------- |
+| `vp install`    | Install dependencies               |
+| `vp check`      | Format check, lint, and type check |
+| `vp fmt`        | Format                             |
+| `vp test --run` | Run the tests                      |
+| `vp run build`  | Build the package into `dist`      |
 
 ## Usage Context
 

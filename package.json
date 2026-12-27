@@ -29,7 +29,8 @@
 	"scripts": {
 		"build": "vp pack",
 		"lint": "vp lint",
-		"lint:fix": "vp lint --fix"
+		"lint:fix": "vp lint --fix",
+		"test": "vp test --run"
 	},
 	"dependencies": {
 		"@actions/core": "^3.0.1"
