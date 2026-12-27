@@ -5,6 +5,7 @@
 		"moduleResolution": "NodeNext",
 		"strict": true,
 		"strictNullChecks": true,
+		"noUncheckedIndexedAccess": true,
 		"forceConsistentCasingInFileNames": true,
 		"noImplicitAny": true,
 		"noImplicitThis": true,
