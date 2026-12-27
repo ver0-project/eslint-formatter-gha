@@ -27,8 +27,21 @@ GitHub's interface.
 - **Language**: TypeScript
 - **Runtime**: Node.js ≥18
 - **Dependencies**: @actions/core for GitHub Actions integration
-- **Build**: TypeScript compiler with declaration files
-- **Package Management**: Yarn v4 with Corepack
+- **Toolchain**: Vite+ (`vp`), configured in `vite.config.ts`. Its lint rules come from `@ver0/oxlint-config`
+- **Build**: `vp pack` bundles `src/index.ts` into `dist/index.js` and `dist/index.d.ts`. `eslint` is a dev dependency,
+  so `deps.neverBundle` lists it to keep its types imported and not copied into the declaration file
+- **Package Management**: Yarn v4, node-modules linker
+
+## Commands
+
+The commands need the global `vp`: https://viteplus.dev/guide/.
+
+| Command        | Description                        |
+| -------------- | ---------------------------------- |
+| `vp install`   | Install dependencies               |
+| `vp check`     | Format check, lint, and type check |
+| `vp fmt`       | Format                             |
+| `vp run build` | Build the package into `dist`      |
 
 ## Usage Context
 
