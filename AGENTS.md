@@ -44,6 +44,11 @@ The commands need the global `vp`: https://viteplus.dev/guide/.
 | `vp test --run` | Run the tests                      |
 | `vp run build`  | Build the package into `dist`      |
 
+Update Vite+ with the global `vp`: run `vp upgrade`, then `vp migrate`. Keep the `vite` resolution that it writes and
+undo its other package-manager settings. Replace each `catalog:` with a plain version, because Dependabot cannot update
+Yarn catalogs. Then remove the catalog and the added `npmPreapprovedPackages` entries from `.yarnrc.yml`, and any
+`vitest` resolution or dependency. Run `vp install` last: it updates the lockfile.
+
 ## Usage Context
 
 This formatter is primarily used in CI/CD pipelines where ESLint runs as part of GitHub Actions workflows. It provides
